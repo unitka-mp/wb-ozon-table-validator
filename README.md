@@ -7,6 +7,7 @@
 - Статья: [Проверка таблиц карточек и контроль цен на Wildberries и Ozon: что проверить до загрузки и через API](https://rasputaem.ru/articles/proverka-tablic-kartochek-i-cen-wb-ozon/)
 - Раздел автоматизации: [Прикладные инструменты Unitka для селлеров](https://rasputaem.ru/automation/)
 - Telegram-канал: [@unitka_mp](https://t.me/unitka_mp)
+- Канал в MAX: [Unitka в MAX](https://max.ru/join/EYiGZskiJbJiX0YQHtldMSw6V9BsBHj5U02cz152ueg)
 
 ## Что проверяет скрипт
 
