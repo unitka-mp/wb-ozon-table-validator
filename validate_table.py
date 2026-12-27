@@ -252,6 +252,7 @@ def validate_rows(
 
 def write_report_xlsx(issues: list[Issue], summary: dict, output_path: Path) -> None:
     wb = Workbook()
+    wb.properties.creator = 'Unitka (rasputaem.ru)'
     header_fill = PatternFill(start_color='EFE7F1', end_color='EFE7F1', fill_type='solid')
     header_font = Font(bold=True, color='351737')
 
@@ -282,6 +283,14 @@ def write_report_xlsx(issues: list[Issue], summary: dict, output_path: Path) -> 
     ws_sum.column_dimensions['B'].width = 64
     for r in range(1, ws_sum.max_row + 1):
         ws_sum.cell(row=r, column=2).alignment = Alignment(wrap_text=True)
+
+    brand_cell = ws_sum.cell(
+        row=ws_sum.max_row + 2,
+        column=1,
+        value='Проверено валидатором Unitka — бесплатные инструменты для селлеров: rasputaem.ru/tools/',
+    )
+    brand_cell.hyperlink = 'https://rasputaem.ru/tools/?utm_source=python_report&utm_medium=tool&utm_campaign=table_validator'
+    brand_cell.font = Font(size=10, italic=True, color='5038A6', underline='single')
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     wb.save(output_path)
@@ -317,6 +326,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[{item.level}] строка {item.row_number} ({item.sku}, {item.field}): {item.message}")
     if len(issues) > 25:
         print(f"... и ещё {len(issues) - 25} замечаний (выгрузите через --report)")
+    print('Бесплатные калькуляторы и настройка под ваш кабинет: https://rasputaem.ru/tools/')
 
     return 1 if summary['errors'] > 0 else 0
 

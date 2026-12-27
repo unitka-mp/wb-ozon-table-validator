@@ -3,8 +3,10 @@
 Лёгкий Python-валидатор от **Unitka** ([rasputaem.ru](https://rasputaem.ru/)) для проверки XLSX- и CSV-таблиц карточек, штрихкодов, габаритов и цен **до загрузки** в кабинеты Wildberries и Ozon.
 
 Подробный разбор частых ошибок и границ между автопроверками через API и ручным контролем:
+- Бесплатные браузерные калькуляторы: [rasputaem.ru/tools/](https://rasputaem.ru/tools/)
 - Статья: [Проверка таблиц карточек и контроль цен на Wildberries и Ozon: что проверить до загрузки и через API](https://rasputaem.ru/articles/proverka-tablic-kartochek-i-cen-wb-ozon/)
 - Раздел автоматизации: [Прикладные инструменты Unitka для селлеров](https://rasputaem.ru/automation/)
+- Telegram-канал: [@unitka_mp](https://t.me/unitka_mp)
 
 ## Что проверяет скрипт
 
